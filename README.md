@@ -73,7 +73,7 @@ cypress-project/
 
 ---
 
-## Task 2 - Reflection
+## Task 2 - Difficulty
 One thing I found difficult was understanding how aliases work in Cypress.
 Initially I was confused about when to use cy.get() versus cy.get('@alias').
 I solved this by understanding that .as() saves a reference to an element,
